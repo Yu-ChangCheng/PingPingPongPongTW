@@ -1,4 +1,5 @@
 action,ticker,shares,limit_price,notional,rationale
-SELL,1303.TW,4,183.5,734.0,REDUCE position
-BUY,2049.TW,40,379.0,15160.0,OPEN long position (entered top-N basket)
-SELL,3665.TW,13,1145.0,14885.0,CLOSE position (left top-N basket)
+BUY,1303.TW,2,183.5,367.0,INCREASE long position
+SELL,2049.TW,40,394.5,15780.0,CLOSE position (left top-N basket)
+SELL,3037.TW,1,561.0,561.0,REDUCE position
+BUY,6415.TW,48,320.5,15384.0,OPEN long position (entered top-N basket)
